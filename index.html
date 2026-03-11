@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saniya G T | Portfolio</title>
+
+<style>
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#0f172a;
+color:white;
+line-height:1.6;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+background:#020617;
+position:sticky;
+top:0;
+}
+
+nav h2{
+color:#38bdf8;
+}
+
+nav ul{
+list-style:none;
+display:flex;
+gap:25px;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+font-weight:500;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#38bdf8;
+}
+
+/* HERO */
+
+.hero{
+height:90vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-size:3rem;
+color:#38bdf8;
+}
+
+.hero p{
+margin-top:10px;
+max-width:600px;
+}
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:12px 28px;
+background:#38bdf8;
+color:black;
+border-radius:30px;
+text-decoration:none;
+font-weight:600;
+transition:0.3s;
+}
+
+.btn:hover{
+background:white;
+}
+
+/* SECTIONS */
+
+section{
+padding:70px 10%;
+}
+
+section h2{
+text-align:center;
+margin-bottom:40px;
+color:#38bdf8;
+}
+
+/* ABOUT */
+
+.about{
+max-width:800px;
+margin:auto;
+text-align:center;
+}
+
+/* SKILLS */
+
+.skills-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+
+.skill-card{
+background:#1e293b;
+padding:20px;
+border-radius:10px;
+text-align:center;
+transition:0.3s;
+}
+
+.skill-card:hover{
+transform:translateY(-5px);
+background:#334155;
+}
+
+/* PROJECT */
+
+.project{
+background:#1e293b;
+padding:25px;
+border-radius:10px;
+max-width:800px;
+margin:auto;
+}
+
+/* EDUCATION */
+
+.education{
+display:grid;
+gap:20px;
+max-width:800px;
+margin:auto;
+}
+
+.edu-card{
+background:#1e293b;
+padding:20px;
+border-radius:10px;
+}
+
+/* CONTACT */
+
+.contact{
+text-align:center;
+}
+
+.contact p{
+margin:10px 0;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:20px;
+background:#020617;
+margin-top:40px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:2.2rem;
+}
+
+nav{
+flex-direction:column;
+gap:10px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+<h2>Saniya</h2>
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#project">Project</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+<h1>Hi, I'm Saniya G T</h1>
+<p>Aspiring Software Developer passionate about AI, Machine Learning and Web Development.</p>
+<a href="#contact" class="btn">Contact Me</a>
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+<h2>About Me</h2>
+<div class="about">
+<p>
+Motivated and detail-oriented engineering student seeking an opportunity to apply
+skills in C++, Java, Python and Web Development. Passionate about building innovative
+solutions using Artificial Intelligence and modern web technologies.
+</p>
+</div>
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+<h2>Skills</h2>
+
+<div class="skills-container">
+
+<div class="skill-card">
+<h3>Programming</h3>
+<p>C++</p>
+<p>Java</p>
+<p>Python</p>
+</div>
+
+<div class="skill-card">
+<h3>Web Technologies</h3>
+<p>HTML</p>
+<p>CSS</p>
+<p>JavaScript</p>
+</div>
+
+<div class="skill-card">
+<h3>Concepts</h3>
+<p>Data Structures</p>
+<p>Artificial Intelligence</p>
+<p>Machine Learning</p>
+</div>
+
+<div class="skill-card">
+<h3>Soft Skills</h3>
+<p>Problem Solving</p>
+<p>Teamwork</p>
+<p>Leadership</p>
+<p>Adaptability</p>
+</div>
+
+</div>
+</section>
+
+<!-- PROJECT -->
+
+<section id="project">
+<h2>Project</h2>
+
+<div class="project">
+
+<h3>AI Based Telemedicine Kiosk</h3>
+
+<p>
+Developed an AI-based telemedicine kiosk with a multilingual voice assistant
+supporting Kannada and English for better accessibility.
+The system also integrates an automated tablet dispenser
+to provide medicines accurately and conveniently.
+</p>
+
+</div>
+
+</section>
+
+<!-- EDUCATION -->
+
+<section id="education">
+<h2>Education</h2>
+
+<div class="education">
+
+<div class="edu-card">
+<h3>Bachelor of Engineering</h3>
+<p>Information Science</p>
+<p>RR Institute of Technology, Bangalore</p>
+<p>CGPA: 8.4 | 2022 – 2026</p>
+</div>
+
+<div class="edu-card">
+<h3>PUC (PCMB)</h3>
+<p>DVS PU College, Chitradurga</p>
+<p>86.5% | 2020 – 2022</p>
+</div>
+
+<div class="edu-card">
+<h3>SSLC</h3>
+<p>DVS High School, Chitradurga</p>
+<p>88.32% | 2019 – 2020</p>
+</div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+<h2>Contact</h2>
+
+<div class="contact">
+
+<p>📧 Email: saniyagt10@gmail.com</p>
+<p>📞 Phone: +91 6360846070</p>
+<p>📍 Bangalore, India</p>
+
+</div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+<p>© 2026 Saniya G T | Portfolio</p>
+</footer>
+
+</body>
+</html>
